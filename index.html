@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<table border="1" cellpadding="20">
+
+    <tr>
+        <td colspan="5">
+            <p>Result: <span id="result"></span></p>
+        </td>
+    </tr>
+
+    <tr>
+        <td onclick="number(1)">1</td>
+        <td onclick="number(2)">2</td>
+        <td onclick="number(3)">3</td>
+        <td onclick="operator('+')">+</td>
+        <td onclick="operator('-')">-</td>
+    </tr>
+
+    <tr>
+        <td onclick="number(4)">4</td>
+        <td onclick="number(5)">5</td>
+        <td onclick="number(6)">6</td>
+        <td onclick="operator('*')">*</td>
+        <td onclick="operator('/')">/</td>
+    </tr>
+
+    <tr>
+        <td onclick="number(7)">7</td>
+        <td onclick="number(8)">8</td>
+        <td onclick="number(9)">9</td>
+        <td colspan="2" onclick="clearData()">C</td>
+    </tr>
+
+    <tr>
+        <td onclick="number(0)">0</td>
+        <td colspan="4" onclick="calculate()">=</td>
+    </tr>
+
+</table>
+
+<script src="note.js"></script>
+
+</body>
+</html>
